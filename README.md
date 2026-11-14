@@ -1,6 +1,7 @@
 # Hi, I'm Ahmed Abdelrahman 👋
 
 ### Software Engineer | Full-Stack Developer | Building Solutions That Matter
+<img align="center" src="https://giffiles.alphacoders.com/363/36302.gif" width="300" hight="600"/>
 
 I'm a final-year Software Engineering student passionate about designing and building software systems that solve real-world problems.
 
