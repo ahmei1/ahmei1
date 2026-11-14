@@ -1,26 +1,113 @@
-<h1 align="center">Hi 👋, I'm Ahmed Abdelrahman</h1>
-<h3 align="center">An aspiring software engineer and Frontend based full-stack Developer and I am passionate about building and designing software systems and websites✨
-</h3>
+# Hi, I'm Ahmed Abdelrahman 👋
 
-<img align="center" src="https://giffiles.alphacoders.com/363/36302.gif" width="300" hight="600"/>
+### Software Engineer | Full-Stack Developer | Building Solutions That Matter
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmei1&label=Profile%20views&color=0e75b6&style=flat" alt="ahmei1" /> </p>
+I'm a final-year Software Engineering student passionate about designing and building software systems that solve real-world problems.
 
-<p align="left"> <a href="https://twitter.com/ahmei_1" target="blank"><img src="https://img.shields.io/twitter/follow/ahmei_1?logo=twitter&style=for-the-badge" alt="ahmei_1" /></a> </p>
+I enjoy working across the full development stack, from crafting intuitive user interfaces to developing backend systems, designing APIs, and working with databases.
 
-- 🔭 i am a final year software engineering student
+I'm continuously improving my engineering skills through hands-on projects, collaboration, hackathons, and exploring emerging technologies.
 
-- 🌱 I’m currently building real world prjects that can scale
+---
 
-- 📫 How to reach me **se.ahmed1010@gmail.com**
+### 🚀 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ahmei_1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmei_1" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/ahmed-abdelrahman-4b5378311?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3be%2bng%2fu4iqxute5qzbsvbta%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ahmed-abdelrahman-4b5378311?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3be%2bng%2fu4iqxute5qzbsvbta%3d%3d" height="30" width="40" /></a>
+- 🎓 Final-year Software Engineering student.
+- 💻 Focused on Full-Stack Software Development.
+- 🛠️ Building practical applications with scalable architectures.
+- 🤖 Exploring AI-powered applications and emerging technologies.
+- 🏆 GDG × Google DeepMind Frontier Hackathon — Top 5.
+- 🥉 Cursor Kigali Hackathon — 3rd Place.
+- 🌍 Open to software engineering internships and collaboration.
+- 📫 Reach me at: **se.ahmed1010@gmail.com**
+
+---
+
+### 🧰 Tech Stack & Tools
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="60" height="60"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="60" height="60"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="60" height="60"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="60" height="60"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/?size=100&id=tGvHBPJaKqEd&format=png&color=000000" alt="javascript" width="60" height="60"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="60" height="60"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="60" height="60"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/?size=100&id=Rc0Xn5AtE8kX&format=png&color=000000" alt="python" width="60" height="60"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/?size=100&id=t5K2CR8feVdX&format=png&color=000000" alt="react" width="60" height="60"/> </a> </p>
+**Backend Development**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,java" />
+</p>
 
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,docker,git,github,linux" />
+</p>
+
+---
+
+### 🌟 Featured Projects
+
+**SignBridge AI**
+
+An AI-powered communication platform designed to bridge communication between Deaf and hearing communities using African sign languages. Built during a 12-hour hackathon with a privacy-first, on-device approach.
+
+**DisasterLens AI**
+
+An AI-powered disaster reporting solution designed to help identify and report accidents, fires, floods, and other emergencies to relevant authorities.
+
+**GraSyn**
+
+A collaborative software development platform focused on improving project coordination, task management, and development workflows.
+
+**Personal Expense Tracker**
+
+A full-stack financial management application that helps users track expenses, manage transactions, and visualize spending patterns.
+
+---
+
+### 🏆 Achievements
+
+- 🥇 Top 5 — GDG × Google DeepMind Frontier Hackathon.
+- 🥉 3rd Place — Cursor Kigali Hackathon.
+- 🎓 ALX Frontend Development Graduate.
+- 🎓 ALX Professional Foundations Graduate.
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmei1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmei1&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmei1&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Let's Connect
+
+I'm always open to connecting with developers, collaborating on meaningful projects, and exploring opportunities to grow as a software engineer.
+
+<p align="left">
+  <a href="https://github.com/ahmei1">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-abdelrahman-8ba7b9389/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/ahmei_1">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="mailto:se.ahmed1010@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Great software is built by solving real problems, one step at a time."</i>
+</p>
