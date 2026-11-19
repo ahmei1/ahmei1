@@ -60,9 +60,7 @@ An AI-powered disaster reporting solution designed to help identify and report a
 
 A collaborative software development platform focused on improving project coordination, task management, and development workflows.
 
-**Personal Expense Tracker**
 
-A full-stack financial management application that helps users track expenses, manage transactions, and visualize spending patterns.
 
 ---
 
