@@ -33,7 +33,7 @@ Content-Type: application/json
   "speaks": ["Arabic", "English"],
   "superpower": "taking an idea from user problem -> UI -> API -> database",
   "obsessions": ["loading states", "empty states", "error states", "things that actually ship"],
-  "works_with_ai": "Cursor writes the boilerplate fast. I make the product decisions.",
+  "works_with_ai": "My AI copilot is a fast research partner and decision sounding board. I make the calls.",
   "currently": [
     "building GraSyn, a workspace for small software teams",
     "levelling up React + TypeScript + Next.js"
@@ -122,13 +122,16 @@ Content-Type: application/json
 sequenceDiagram
     participant U as Real user
     participant A as Ahmed
-    participant C as Cursor (AI)
+    participant C as AI copilot
     participant P as Production
     U->>A: this process is painful
-    A->>A: scope it small, design the flow
-    A->>C: precise prompt + API contract
-    C-->>A: draft code
-    A->>A: review, refactor, decide
+    A->>A: scope it small
+    A->>C: research the options, trade-offs, prior art
+    C-->>A: fast findings + pros and cons
+    A->>C: stress-test my plan
+    C-->>A: risks, edge cases, alternatives
+    Note over A,C: The copilot advises. Ahmed decides.
+    A->>A: decide, design, build
     A->>P: ship it
     P-->>U: problem solved
 ```
